@@ -1,0 +1,13 @@
+Q1. Could you explian what is github action?
+Q2. What is work flow?
+Q3. Could you explain github Architecture.
+Q4. Can you show the .yaml file where we applied CI/CD?
+Q5. Application 
+    GitHub Action(Major features of GitHub)
+    Workflow(Pipeline)
+    CICD
+    Worker process(By default provided by GitHub Actions)
+    Deployed on Azure web App / Azure Function
+
+Note:- 2-3 Session to cover Key voult
+
