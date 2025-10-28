@@ -135,3 +135,4 @@ D:\Azure\GitHubAction\githubcicd\obj\Debug\net8.0\refint\githubcicd.dll
 D:\Azure\GitHubAction\githubcicd\obj\Debug\net8.0\githubcicd.pdb
 D:\Azure\GitHubAction\githubcicd\obj\Debug\net8.0\githubcicd.genruntimeconfig.cache
 D:\Azure\GitHubAction\githubcicd\obj\Debug\net8.0\ref\githubcicd.dll
+D:\Azure\GitHubAction\githubcicd\obj\Debug\net8.0\githubcicd.sourcelink.json
